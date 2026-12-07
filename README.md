@@ -1,20 +1,20 @@
-# Ondara Kanagawa Lotus for Omarchy
+# Ondara Ukiyo Day for Omarchy
 
-The **Kanagawa Lotus** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Kanagawa Lotus**
 (light), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Kanagawa Lotus](backgrounds/0-0_1-glow.png)
+![Ondara Ukiyo Day](backgrounds/0-0_1-glow.png)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-kanagawa-lotus-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ukiyo-day-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-kanagawa-lotus
+omarchy theme set ondara-ukiyo-day
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
